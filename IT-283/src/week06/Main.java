@@ -47,13 +47,15 @@ public class Main {
         //1. Extends Post superclass
         //2. Contains private eventName and location String fields
         //3. Uses a constructor with parameters for ID, author, event name, and location
-        //4. Calls superclass constructor usign super()
+        //4. Calls superclass constructor using super()
         //5. Provides getDetails() method that includes event name and location
         // Then, in Main.java, must creat an EventPost and add it to the existing NewsFeed
 
+    NewsFeed event = new NewsFeed();
 
+    event.addPost(new EventPost("LabWorkShop", "Alex", "OOP implementation", "Room 301"));
 
-
+    event.printAll();
 
 
 
