@@ -1,76 +1,62 @@
-package Week04;
+package Week05;
 
-import java.util.ArrayList;
-import java.util.Set;
+import Week04.MusicOrganizer;
 
 public class Main {
     public static void main(String[] args) {
+    // 100point = class
+    // Midterm Exam - 2 phases - 20% 20points
+        //PHASE #1: Paper work - 30min 15 points
+        //PHASE #2: Coding Challenge - 3 hours submission
 
-        //Student
-//        String firstName = "aa";
-//        String lastName = "BB";
-//        int age = 18;
-//        int IDNumber = 123456;
-//        boolean isStudent = true;
-
-//        System.out.println(firstName + " " + lastName);
-
-//        ArrayList<String> student = new ArrayList<String>();
-//
-//        System.out.println(student.size());
-//        student.add("John");
-//        student.add("Bruno");
-//        student.add("Cheshty");
-//        System.out.println(student.size());
-//
-//        student.add(0, "Thomas");
-//        student.add(4, "Pham");
-//        student.add(5, "Pandey");
-//        System.out.println(student.get(2));
-//student.set(0, "Sayson");
-//        System.out.println(student.get(0));
-//
-//        student.remove(1);
-//
-//        for (int i = 0; i <student.size(); i++){
-//            System.out.println ("Index at "+ i+  " = " + student.get(i));
+//        class Counter {
+//            int value = 0;
+//            void increase(int amount){
+//                value += amount;
+//            }
 //        }
-//
-//        for(int i =1; i<10; i++){
-//            System.out.println ("Index at "+ i);
-//        }
+//        Counter first = new Counter();
+//        Counter secndt = first;
+//        second.increase(3);
+//        System.out.println(first.value); 3
 
 
-//        int i = 1;
-//        while (i < 5) {
-//            System.out.println(i);
-////            i++;
-//        }
 
-//        String[] cars = {"Volvo", "BMW", "Ford", "Mazda"};
-//        for (String car : cars) {
-//            System.out.println(car);
-//        }
-
-    //MusicOrganizer
-        MusicOrganizer organizer = new MusicOrganizer();
-        organizer.addFiles("music1");
-        organizer.addFiles("music2");
-        organizer.addFiles("music3");
-        organizer.addFiles("music4");
+        //First and second both refer to the same Counter object when second increase(3)
+        //change value, the same object is changed. So first value is also 3
 
 
-        System.out.println("Number of files: "+organizer.getNumberOfFiles());
 
-//        organizer.displayList();
-//        System.out.println(organizer.getFiles(3));
-//        organizer.displayListOfFiles();
-//        organizer.displaySingleFile(-1);
-//        System.out.println(organizer.getFile(52));
-        organizer.removeSingleFile(0);
-    organizer.displayList();
-    organizer.updateSingleFile(1, "UpdatedMusic3");
-        organizer.displayList();
+
+
+
+
+
+
+
+
+        //Check your emails:
+        //Coding Challenge
+        //Scenario: Columbia College needs a basic Java application that can register equipment,
+        // check items out to students, return items, search inventory, and display equipment info
+
+        //You must create three Java classes:
+        // 1.  Equipment.java - represents an individual equipment item
+        // 2.  EquipmentInventory.java - manages a collection of Equipment objects
+        // 3.  Main.java - create objects demonstrate the application
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
