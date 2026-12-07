@@ -17,7 +17,7 @@ public class DVD extends LibraryItem{
 
     @Override
     public String getDetails(){
-        return super.getDetails() + " Director: " + director;
+        return super.getDetails() + "; Director: " + director;
     }
 
     @Override

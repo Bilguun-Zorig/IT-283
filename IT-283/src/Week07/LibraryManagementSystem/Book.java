@@ -21,7 +21,7 @@ public class Book extends LibraryItem {
 
     @Override
     public String getDetails(){
-        return super.getDetails() + " Author: " + author;
+        return super.getDetails() + "; Author: " + author;
     }
 
     @Override
